@@ -156,7 +156,7 @@ I'm a full-stack developer based in **Addis Ababa, Ethiopia** who likes owning a
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 | Area | Tools |
 | --- | --- |
