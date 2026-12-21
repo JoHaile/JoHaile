@@ -6,7 +6,7 @@
 
 **Full-stack web platforms · Offline AI tools · Native Windows apps**
 
-<a href="#-lets-work-together"><img src="https://img.shields.io/badge/Open%20to%20work-Remote%20%2F%20Addis%20Ababa-16A34A?style=for-the-badge" alt="Open to work" /></a>
+<a href="#-lets-work-together" target="_blank"><img src="https://img.shields.io/badge/Open%20to%20work-Remote%20%2F%20Addis%20Ababa-16A34A?style=for-the-badge" alt="Open to work" /></a>
 <a href="https://portfolio.jo-haile.workers.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-portfolio.jo--haile.workers.dev-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/johnny-haile" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:yohannes.h93@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
