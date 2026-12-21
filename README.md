@@ -6,11 +6,11 @@
 
 **Full-stack web platforms · Offline AI tools · Native Windows apps**
 
-[![Open to work](https://img.shields.io/badge/Open%20to%20work-Remote%20%2F%20Addis%20Ababa-16A34A?style=for-the-badge)](#-lets-work-together)
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.jo--haile.workers.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio.jo-haile.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnny-haile)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yohannes.h93@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-Download-16A34A?style=for-the-badge&logo=readme&logoColor=white)](https://portfolio.jo-haile.workers.dev/Yohannes_Haile_Resume.pdf)
+<a href="#-lets-work-together"><img src="https://img.shields.io/badge/Open%20to%20work-Remote%20%2F%20Addis%20Ababa-16A34A?style=for-the-badge" alt="Open to work" /></a>
+<a href="https://portfolio.jo-haile.workers.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-portfolio.jo--haile.workers.dev-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/johnny-haile" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:yohannes.h93@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+<a href="https://portfolio.jo-haile.workers.dev/Yohannes_Haile_Resume.pdf" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-Download-16A34A?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Resume" /></a>
 
 <sub>**[Featured projects](#-featured-projects)** · **[What I do](#-what-i-do)** · **[Tech stack](#-tech-stack)** · **[Experience](#-experience)**</sub>
 
@@ -25,91 +25,91 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JoHaile/fidelkeys"><img src="assets/projects/fidelkeys.jpg" width="100%" alt="FidelKeys — Amharic keyboard layout app for Windows"></a>
-      <h3>🦀 <a href="https://github.com/JoHaile/fidelkeys">FidelKeys</a></h3>
+      <a href="https://github.com/JoHaile/fidelkeys" target="_blank" rel="noopener noreferrer"><img src="assets/projects/fidelkeys.jpg" width="100%" alt="FidelKeys — Amharic keyboard layout app for Windows"></a>
+      <h3>🦀 <a href="https://github.com/JoHaile/fidelkeys" target="_blank" rel="noopener noreferrer">FidelKeys</a></h3>
       <p><strong>🆕 NEW · v0.1.0</strong> · Native Windows keyboard layout</p>
       <p>A native Windows 10/11 tray app that types Amharic (Ethiopic) on a normal US QWERTY keyboard. Two layouts — Phonetic (SERA) and Power Ge'ez — a global hotkey, and one portable ~330 KB executable with no network, telemetry, or admin rights.</p>
-      <p><a href="https://github.com/JoHaile/fidelkeys/releases/latest"><strong>Download for Windows ↗</strong></a> · <a href="https://github.com/JoHaile/fidelkeys">Source code ↗</a></p>
+      <p><a href="https://github.com/JoHaile/fidelkeys/releases/latest" target="_blank" rel="noopener noreferrer"><strong>Download for Windows ↗</strong></a> · <a href="https://github.com/JoHaile/fidelkeys" target="_blank" rel="noopener noreferrer">Source code ↗</a></p>
       <p><code>Rust</code> <code>Windows API</code> <code>Direct2D</code> <code>MIT</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JoHaile/Amharic-Speech-to-Text"><img src="assets/projects/amharic-stt.jpg" width="100%" alt="Amharic Speech-to-Text — local web app interface"></a>
-      <h3>🎙️ <a href="https://github.com/JoHaile/Amharic-Speech-to-Text">Amharic Speech-to-Text</a></h3>
+      <a href="https://github.com/JoHaile/Amharic-Speech-to-Text" target="_blank" rel="noopener noreferrer"><img src="assets/projects/amharic-stt.jpg" width="100%" alt="Amharic Speech-to-Text — local web app interface"></a>
+      <h3>🎙️ <a href="https://github.com/JoHaile/Amharic-Speech-to-Text" target="_blank" rel="noopener noreferrer">Amharic Speech-to-Text</a></h3>
       <p><strong>🆕 NEW · OFFLINE AI</strong> · Local Amharic speech recognition</p>
       <p>A local Flask app and CLI that transcribes Amharic speech entirely on CPU. Switch between Shook Tiny and Wav2Vec2 XLSR, record with a live waveform, upload audio, edit results, and browse transcription history — no cloud API or GPU.</p>
-      <p><a href="https://github.com/JoHaile/Amharic-Speech-to-Text"><strong>Explore the project ↗</strong></a></p>
+      <p><a href="https://github.com/JoHaile/Amharic-Speech-to-Text" target="_blank" rel="noopener noreferrer"><strong>Explore the project ↗</strong></a></p>
       <p><code>Python</code> <code>PyTorch</code> <code>Transformers</code> <code>Flask</code> <code>JavaScript</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JoHaile/building-plan"><img src="assets/projects/building-plan.jpg" width="100%" alt="G+2 Residence Building Plan — offline HTML drawing viewer"></a>
-      <h3>📐 <a href="https://github.com/JoHaile/building-plan">G+2 Residence Building Plan</a></h3>
+      <a href="https://github.com/JoHaile/building-plan" target="_blank" rel="noopener noreferrer"><img src="assets/projects/building-plan.jpg" width="100%" alt="G+2 Residence Building Plan — offline HTML drawing viewer"></a>
+      <h3>📐 <a href="https://github.com/JoHaile/building-plan" target="_blank" rel="noopener noreferrer">G+2 Residence Building Plan</a></h3>
       <p><strong>🆕 NEW · ARCHITECTURE</strong> · SVG drawings + offline viewer</p>
       <p>Three floor plans and a front elevation redrawn as standalone scalable SVGs, generated with Python and bundled into a self-contained HTML viewer with zoom, pan, layer toggles, and SVG export. Presentation drawings — not a construction document.</p>
-      <p><a href="https://github.com/JoHaile/building-plan"><strong>View the drawings &amp; source ↗</strong></a></p>
+      <p><a href="https://github.com/JoHaile/building-plan" target="_blank" rel="noopener noreferrer"><strong>View the drawings &amp; source ↗</strong></a></p>
       <p><code>HTML</code> <code>SVG</code> <code>Python</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.enjoyethiopia.com/"><img src="assets/projects/enjoy-ethiopia.jpg" width="100%" alt="Enjoy Ethiopia — tourism and booking platform"></a>
-      <h3>🌍 <a href="https://www.enjoyethiopia.com/">Enjoy Ethiopia</a></h3>
+      <a href="https://www.enjoyethiopia.com/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/enjoy-ethiopia.jpg" width="100%" alt="Enjoy Ethiopia — tourism and booking platform"></a>
+      <h3>🌍 <a href="https://www.enjoyethiopia.com/" target="_blank" rel="noopener noreferrer">Enjoy Ethiopia</a></h3>
       <p><strong>🟢 LIVE</strong> · Tourism &amp; booking platform</p>
       <p>A multi-brand tourism platform bringing <strong>Travel Ethiopia</strong> and <strong>Enjoy Ethiopia</strong> together in one shared system, with end-to-end booking workflows, email-verified authentication, and a relational data model.</p>
-      <p><a href="https://www.enjoyethiopia.com/"><strong>Explore the live platform ↗</strong></a></p>
+      <p><a href="https://www.enjoyethiopia.com/" target="_blank" rel="noopener noreferrer"><strong>Explore the live platform ↗</strong></a></p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Better Auth</code> <code>Prisma</code> <code>PostgreSQL</code> <code>React Hook Form</code> <code>Zod</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://stream-flex.jo-haile.workers.dev/"><img src="assets/projects/streamflix.jpg" width="100%" alt="StreamFlix — movie streaming and virtual cinema app"></a>
-      <h3>🎬 <a href="https://stream-flex.jo-haile.workers.dev/">StreamFlix</a></h3>
+      <a href="https://stream-flex.jo-haile.workers.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/streamflix.jpg" width="100%" alt="StreamFlix — movie streaming and virtual cinema app"></a>
+      <h3>🎬 <a href="https://stream-flex.jo-haile.workers.dev/" target="_blank" rel="noopener noreferrer">StreamFlix</a></h3>
       <p><strong>🟢 LIVE</strong> · Streaming &amp; virtual cinema</p>
       <p>A movie and TV streaming app with room-based virtual cinemas. Friends can join a shared room and watch together with synchronized playback.</p>
-      <p><a href="https://stream-flex.jo-haile.workers.dev/"><strong>Watch the app ↗</strong></a> · <a href="https://github.com/JoHaile/stream-flex">Source code ↗</a></p>
+      <p><a href="https://stream-flex.jo-haile.workers.dev/" target="_blank" rel="noopener noreferrer"><strong>Watch the app ↗</strong></a> · <a href="https://github.com/JoHaile/stream-flex" target="_blank" rel="noopener noreferrer">Source code ↗</a></p>
       <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Tailwind CSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://career-guide-ai-nine.vercel.app/"><img src="assets/projects/career-guide-ai.jpg" width="100%" alt="Career Guide AI — career planning and interview practice"></a>
-      <h3>🧠 <a href="https://career-guide-ai-nine.vercel.app/">Career Guide AI</a></h3>
+      <a href="https://career-guide-ai-nine.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/career-guide-ai.jpg" width="100%" alt="Career Guide AI — career planning and interview practice"></a>
+      <h3>🧠 <a href="https://career-guide-ai-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Career Guide AI</a></h3>
       <p><strong>🤖 AI PRODUCT</strong> · Career planning &amp; interview practice</p>
       <p>An AI career mentor that helps users explore career paths, identify skill gaps, and practice interviews through interactive simulations with performance feedback.</p>
-      <p><a href="https://career-guide-ai-nine.vercel.app/"><strong>Try the app ↗</strong></a> · <a href="https://github.com/JoHaile/career-guide-ai">Source code ↗</a></p>
+      <p><a href="https://career-guide-ai-nine.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Try the app ↗</strong></a> · <a href="https://github.com/JoHaile/career-guide-ai" target="_blank" rel="noopener noreferrer">Source code ↗</a></p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>LLM Integration</code> <code>Python</code> <code>Node.js</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JoHaile/pharmacy-inventory-and-delivery"><img src="assets/projects/pharmacy-system.jpg" width="100%" alt="Pharmacy Inventory and Delivery System"></a>
-      <h3>💊 <a href="https://github.com/JoHaile/pharmacy-inventory-and-delivery">Pharmacy Inventory &amp; Delivery System</a></h3>
+      <a href="https://github.com/JoHaile/pharmacy-inventory-and-delivery" target="_blank" rel="noopener noreferrer"><img src="assets/projects/pharmacy-system.jpg" width="100%" alt="Pharmacy Inventory and Delivery System"></a>
+      <h3>💊 <a href="https://github.com/JoHaile/pharmacy-inventory-and-delivery" target="_blank" rel="noopener noreferrer">Pharmacy Inventory &amp; Delivery System</a></h3>
       <p><strong>🏆 2ND PLACE</strong> · University of Gondar Hackathon</p>
       <p>An operations dashboard for managing pharmacy inventory, processing orders, and coordinating deliveries, supported by secure authentication and a relational data layer.</p>
-      <p><a href="https://github.com/JoHaile/pharmacy-inventory-and-delivery"><strong>Explore the source ↗</strong></a></p>
+      <p><a href="https://github.com/JoHaile/pharmacy-inventory-and-delivery" target="_blank" rel="noopener noreferrer"><strong>Explore the source ↗</strong></a></p>
       <p><code>Next.js</code> <code>Better Auth</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Tailwind CSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://car-rental-puce-ten-74.vercel.app/"><img src="assets/projects/car-rental.jpg" width="100%" alt="Car Rental Web App — reservation and rental platform"></a>
-      <h3>🚗 <a href="https://car-rental-puce-ten-74.vercel.app/">Car Rental Web App</a></h3>
+      <a href="https://car-rental-puce-ten-74.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/car-rental.jpg" width="100%" alt="Car Rental Web App — reservation and rental platform"></a>
+      <h3>🚗 <a href="https://car-rental-puce-ten-74.vercel.app/" target="_blank" rel="noopener noreferrer">Car Rental Web App</a></h3>
       <p><strong>🟢 LIVE</strong> · Rental &amp; reservation platform</p>
       <p>A car rental platform with reservation workflows, role-based access control, automated transactional emails, and real-time rental updates.</p>
-      <p><a href="https://car-rental-puce-ten-74.vercel.app/"><strong>Explore the live app ↗</strong></a> · <a href="https://github.com/JoHaile/car-rental">Source code ↗</a></p>
+      <p><a href="https://car-rental-puce-ten-74.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Explore the live app ↗</strong></a> · <a href="https://github.com/JoHaile/car-rental" target="_blank" rel="noopener noreferrer">Source code ↗</a></p>
       <p><code>Next.js</code> <code>PostgreSQL</code> <code>shadcn/ui</code> <code>React Hook Form</code> <code>Zod</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://obedtemba.vercel.app/"><img src="assets/projects/obed-temba.jpg" width="100%" alt="Obed Temba Tuyumvire — conservation and eco-tourism website"></a>
-      <h3>🦁 <a href="https://obedtemba.vercel.app/">Obed Temba Tuyumvire</a></h3>
+      <a href="https://obedtemba.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/obed-temba.jpg" width="100%" alt="Obed Temba Tuyumvire — conservation and eco-tourism website"></a>
+      <h3>🦁 <a href="https://obedtemba.vercel.app/" target="_blank" rel="noopener noreferrer">Obed Temba Tuyumvire</a></h3>
       <p><strong>🤝 CLIENT PROJECT</strong> · Conservation &amp; eco-tourism</p>
       <p>A website for a conservation leader in Eastern DRC, featuring tour packages, editorial stories, testimonials, and speaking-inquiry flows.</p>
-      <p><a href="https://obedtemba.vercel.app/"><strong>Visit the live website ↗</strong></a></p>
+      <p><a href="https://obedtemba.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Visit the live website ↗</strong></a></p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JoHaile/Typing-speed-racer"><img src="assets/projects/typing-racer.jpg" width="100%" alt="Typing Speed Racer — JavaFX desktop typing game"></a>
-      <h3>⌨️ <a href="https://github.com/JoHaile/Typing-speed-racer">Typing Speed Racer</a></h3>
+      <a href="https://github.com/JoHaile/Typing-speed-racer" target="_blank" rel="noopener noreferrer"><img src="assets/projects/typing-racer.jpg" width="100%" alt="Typing Speed Racer — JavaFX desktop typing game"></a>
+      <h3>⌨️ <a href="https://github.com/JoHaile/Typing-speed-racer" target="_blank" rel="noopener noreferrer">Typing Speed Racer</a></h3>
       <p><strong>🖥️ DESKTOP APP</strong> · JavaFX typing game</p>
       <p>A desktop typing game featuring real-time speed and accuracy tracking, scoring, and progressive gameplay.</p>
-      <p><a href="https://github.com/JoHaile/Typing-speed-racer"><strong>Explore the source ↗</strong></a></p>
+      <p><a href="https://github.com/JoHaile/Typing-speed-racer" target="_blank" rel="noopener noreferrer"><strong>Explore the source ↗</strong></a></p>
       <p><code>Java</code> <code>JavaFX</code> <code>Object-Oriented Programming</code></p>
     </td>
   </tr>
@@ -200,7 +200,7 @@ I'm a full-stack developer based in **Addis Ababa, Ethiopia** who likes owning a
 
 <img src="assets/stats/github-stats.svg" width="49%" alt="GitHub stats: commits, stars, pull requests and repositories" /> <img src="assets/stats/top-languages.svg" width="49%" alt="Top languages by code volume — TypeScript, HTML, Rust, JavaScript, Python and Other" />
 
-<sub>Public GitHub activity, refreshed nightly · <a href="https://github.com/JoHaile?tab=repositories">Browse all repositories ↗</a></sub>
+<sub>Public GitHub activity, refreshed nightly · <a href="https://github.com/JoHaile?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all repositories ↗</a></sub>
 
 </div>
 
@@ -213,10 +213,10 @@ I'm a full-stack developer based in **Addis Ababa, Ethiopia** who likes owning a
 **Have a product to ship, a role to fill, or an idea worth building?**<br>
 I'm available for **full-time roles, contracts, and product collaborations** — remote or in Addis Ababa.
 
-[![Email me](https://img.shields.io/badge/Email_Me-yohannes.h93%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yohannes.h93@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.jo--haile.workers.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio.jo-haile.workers.dev/)
-[![Resume](https://img.shields.io/badge/Resume-Download-16A34A?style=for-the-badge&logo=readme&logoColor=white)](https://portfolio.jo-haile.workers.dev/Yohannes_Haile_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnny-haile)
+<a href="mailto:yohannes.h93@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email_Me-yohannes.h93%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+<a href="https://portfolio.jo-haile.workers.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-portfolio.jo--haile.workers.dev-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio.jo-haile.workers.dev/Yohannes_Haile_Resume.pdf" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-Download-16A34A?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Resume" /></a>
+<a href="https://linkedin.com/in/johnny-haile" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 
 </div>
 
