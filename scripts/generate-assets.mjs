@@ -24,18 +24,19 @@ const TOKEN = process.env.GITHUB_TOKEN || "";
 const STATS_ONLY = process.argv.includes("--stats-only");
 
 const CORE = {
-  commits: 792,
-  stars: 21,
-  prs: 25,
-  repos: 17,
+  commits: 911,
+  stars: 23,
+  prs: 31,
+  repos: 21,
   since: 2024,
+  languageCount: 9,
   languages: [
-    { name: "TypeScript", pct: 84.7 },
-    { name: "JavaScript", pct: 7.7 },
-    { name: "CSS", pct: 3.3 },
-    { name: "Java", pct: 2.3 },
-    { name: "Jupyter Notebook", pct: 1.5 },
-    { name: "HTML", pct: 0.5 },
+    { name: "TypeScript", pct: 54.8 },
+    { name: "HTML", pct: 15.0 },
+    { name: "Rust", pct: 11.7 },
+    { name: "JavaScript", pct: 7.3 },
+    { name: "Python", pct: 5.6 },
+    { name: "Other", pct: 5.6 },
   ],
 };
 
@@ -66,12 +67,12 @@ async function collectStats() {
     out.repos = user.public_repos;
     out.since = new Date(user.created_at).getUTCFullYear();
 
-    const repos = (await api(`/users/${LOGIN}/repos?per_page=100&sort=pushed`)).filter((r) => !r.fork);
+    const repos = (await api(`/users/${LOGIN}/repos?per_page=100&sort=pushed`)).filter((r) => !r.fork && !r.private);
     out.stars = repos.reduce((sum, r) => sum + r.stargazers_count, 0);
 
     const [commits, prs] = await Promise.all([
-      api(`/search/commits?q=author:${LOGIN}&per_page=1`),
-      api(`/search/issues?q=author:${LOGIN}+type:pr&per_page=1`),
+      api(`/search/commits?q=author:${LOGIN}+is:public&per_page=1`),
+      api(`/search/issues?q=author:${LOGIN}+type:pr+is:public&per_page=1`),
     ]);
     out.commits = commits.total_count;
     out.prs = prs.total_count;
@@ -87,10 +88,12 @@ async function collectStats() {
     }
     const sum = Object.values(totals).reduce((a, b) => a + b, 0);
     if (sum > 0) {
-      out.languages = Object.entries(totals)
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 6)
-        .map(([name, bytes]) => ({ name, pct: +((bytes / sum) * 100).toFixed(1) }));
+      const ranked = Object.entries(totals).sort((a, b) => b[1] - a[1]);
+      const top = ranked.slice(0, 5);
+      const otherBytes = ranked.slice(5).reduce((total, [, bytes]) => total + bytes, 0);
+      out.languageCount = ranked.length;
+      out.languages = top.map(([name, bytes]) => ({ name, pct: +((bytes / sum) * 100).toFixed(1) }));
+      if (otherBytes > 0) out.languages.push({ name: "Other", pct: +((otherBytes / sum) * 100).toFixed(1) });
     }
   } catch (err) {
     console.warn(`stats unavailable (${err.message}); keeping previous values`);
@@ -197,7 +200,7 @@ async function headerSvg() {
   </g>
 
   <text x="600" y="168" text-anchor="middle" fill="${P.muted}"
-        font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="4.2">FULL-STACK DEVELOPER · NEXT.JS · REACT · TYPESCRIPT</text>
+        font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="4.2">FULL-STACK DEVELOPER · TYPESCRIPT · PYTHON · RUST</text>
 </svg>
 `;
 }
@@ -293,7 +296,7 @@ async function languagesSvg(d) {
   <text x="465" y="43" text-anchor="end" fill="${P.muted}" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="500" letter-spacing="1.6">BY CODE VOLUME</text>
   <rect x="30" y="60.5" width="435" height="1" fill="${P.line}"/>
   ${paths}
-  <text x="${cx}" y="${cy - 2}" text-anchor="middle" fill="${P.gold}" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600">${langs.length}</text>
+  <text x="${cx}" y="${cy - 2}" text-anchor="middle" fill="${P.gold}" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600">${d.languageCount ?? langs.length}</text>
   <text x="${cx}" y="${cy + 15}" text-anchor="middle" fill="${P.muted}" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2">LANGS</text>
   ${legend}
 </svg>
