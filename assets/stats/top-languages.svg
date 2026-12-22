@@ -9,29 +9,29 @@
   <text x="30" y="43" fill="#9C7B31" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.6">TOP LANGUAGES</text>
   <text x="465" y="43" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="500" letter-spacing="1.6">BY CODE VOLUME</text>
   <rect x="30" y="60.5" width="435" height="1" fill="#E4DBC7"/>
-  <path d="M 150.00 46.00 A 76 76 0 1 1 127.42 194.57 L 135.74 167.83 A 48 48 0 1 0 150.00 74.00 Z" fill="#3178C6" stroke="#F7F4EC" stroke-width="1.5"/>
-  <path d="M 127.42 194.57 A 76 76 0 0 1 78.02 146.39 L 104.54 137.41 A 48 48 0 0 0 135.74 167.83 Z" fill="#E34F26" stroke="#F7F4EC" stroke-width="1.5"/>
-  <path d="M 78.02 146.39 A 76 76 0 0 1 80.25 91.82 L 105.95 102.94 A 48 48 0 0 0 104.54 137.41 Z" fill="#DEA584" stroke="#F7F4EC" stroke-width="1.5"/>
-  <path d="M 80.25 91.82 A 76 76 0 0 1 100.82 64.05 L 118.94 85.40 A 48 48 0 0 0 105.95 102.94 Z" fill="#F7DF1E" stroke="#F7F4EC" stroke-width="1.5"/>
-  <path d="M 100.82 64.05 A 76 76 0 0 1 123.81 50.66 L 133.46 76.94 A 48 48 0 0 0 118.94 85.40 Z" fill="#3572A5" stroke="#F7F4EC" stroke-width="1.5"/>
-  <path d="M 123.81 50.66 A 76 76 0 0 1 150.00 46.00 L 150.00 74.00 A 48 48 0 0 0 133.46 76.94 Z" fill="#A8863C" stroke="#F7F4EC" stroke-width="1.5"/>
+  <path d="M 150.00 46.00 A 76 76 0 1 1 121.58 192.49 L 132.05 166.52 A 48 48 0 1 0 150.00 74.00 Z" fill="#3178C6" stroke="#F7F4EC" stroke-width="1.5"/>
+  <path d="M 121.58 192.49 A 76 76 0 0 1 76.89 142.74 L 103.82 135.10 A 48 48 0 0 0 132.05 166.52 Z" fill="#E34F26" stroke="#F7F4EC" stroke-width="1.5"/>
+  <path d="M 76.89 142.74 A 76 76 0 0 1 81.03 90.07 L 106.44 101.84 A 48 48 0 0 0 103.82 135.10 Z" fill="#DEA584" stroke="#F7F4EC" stroke-width="1.5"/>
+  <path d="M 81.03 90.07 A 76 76 0 0 1 101.19 63.75 L 119.17 85.21 A 48 48 0 0 0 106.44 101.84 Z" fill="#F7DF1E" stroke="#F7F4EC" stroke-width="1.5"/>
+  <path d="M 101.19 63.75 A 76 76 0 0 1 123.36 50.82 L 133.17 77.05 A 48 48 0 0 0 119.17 85.21 Z" fill="#3572A5" stroke="#F7F4EC" stroke-width="1.5"/>
+  <path d="M 123.36 50.82 A 76 76 0 0 1 150.00 46.00 L 150.00 74.00 A 48 48 0 0 0 133.17 77.05 Z" fill="#A8863C" stroke="#F7F4EC" stroke-width="1.5"/>
   <text x="150" y="120" text-anchor="middle" fill="#9C7B31" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600">9</text>
   <text x="150" y="137" text-anchor="middle" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2">LANGS</text>
   <rect x="262" y="75" width="10" height="10" rx="2.5" fill="#3178C6"/>
   <text x="280" y="86" fill="#221F1B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">TypeScript</text>
-  <text x="465" y="86" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">54.8%</text>
+  <text x="465" y="86" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">56.1%</text>
   <rect x="262" y="97" width="10" height="10" rx="2.5" fill="#E34F26"/>
   <text x="280" y="108" fill="#221F1B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">HTML</text>
-  <text x="465" y="108" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">15.0%</text>
+  <text x="465" y="108" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">14.5%</text>
   <rect x="262" y="119" width="10" height="10" rx="2.5" fill="#DEA584"/>
   <text x="280" y="130" fill="#221F1B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Rust</text>
-  <text x="465" y="130" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">11.7%</text>
+  <text x="465" y="130" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">11.3%</text>
   <rect x="262" y="141" width="10" height="10" rx="2.5" fill="#F7DF1E"/>
   <text x="280" y="152" fill="#221F1B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">JavaScript</text>
-  <text x="465" y="152" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">7.3%</text>
+  <text x="465" y="152" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">7.0%</text>
   <rect x="262" y="163" width="10" height="10" rx="2.5" fill="#3572A5"/>
   <text x="280" y="174" fill="#221F1B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Python</text>
-  <text x="465" y="174" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">5.6%</text>
+  <text x="465" y="174" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">5.4%</text>
   <rect x="262" y="185" width="10" height="10" rx="2.5" fill="#A8863C"/>
   <text x="280" y="196" fill="#221F1B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Other</text>
   <text x="465" y="196" text-anchor="end" fill="#7A7062" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">5.6%</text>
